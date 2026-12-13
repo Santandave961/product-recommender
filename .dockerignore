@@ -1,0 +1,9 @@
+*.jsonl
+*.jsonl.gz
+interactions.csv
+results.csv
+__pycache__/
+.venv/
+venv/
+.git/
+.vscode/

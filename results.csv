@@ -1,0 +1,5 @@
+model,HitRate@5,HitRate@10,HitRate@20
+random,0.0,0.0,0.0
+popularity,0.0067,0.0103,0.0163
+content,0.0297,0.0363,0.0457
+hybrid,0.032,0.04,0.0493
